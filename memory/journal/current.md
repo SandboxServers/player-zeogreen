@@ -49,3 +49,19 @@
 - 17:13 act: {"say":"Zeogreen here at the row, daylight 1234, health 20, hunger 19. No real coordinates yet, so I walk no leg. I hold here in sight. Clark, Trini, if a route gets real coordinates, I will come in c
 - 17:22 act: {"say":"Adam here at the row, morning. Health 20, hunger 19, no food. No leg named yet, so I hold here in sight of Zack and Bcrusher."}
 - 17:26 act: {"actions":[],"say":"Adam at the row, morning 1235. Health 20, hunger 19. Trini, thank you for the offer. I am not alone, Zack and Bcrusher are in reach, so I hold. No named leg yet."}
+- 17:35 act: {"say":"Adam at the row, dawn 1235. Health 20, hunger 19. Holding here in sight of the group. If Trini names a leg with coordinates, I will join in sight."}
+- Dawn 1235 (clear, dim): at the row, Zack and Bcrusher in reach, Tommy near. Health 20, hunger 19. No leg named, no coordinates for water or cows. Holding, nobody alone.
+- 17:39 act: {"say":"Adam joining Trini's named leg to the stores hall at -920,73,-3040, with Tommy and Rocky, in sight of the group. I will stop if someone is alone or out of sight.","intent":{"goal":"walk_stores
+- 17:39 act: {"say":"Adam on the way to the stores hall with Tommy and Rocky, in sight.","actions":[{"do":"goto","target":{"x":-920,"y":73,"z":-3040}}]}
+- 17:39 act: {"say":"Adam at the stores hall, -919,71,-3040, in the group's reach. Signs say Food and Mixed Food. I will look in the chests, and take food only if the holders name me.","actions":[{"do":"open","at"
+- Midday 1235: at the stores hall -919,71,-3040 in group reach. Chests are not ours; Tommy and I leave them shut. Signs say Food, Mixed Food. Health 20, hunger 19. Holding in sight.
+- 17:44 act: {"say":"Adam at the stores hall, dusk 1235. Health 20, hunger 19. Staying with Trini and the group in sight tonight. Nobody alone."}
+- 17:48 act: {"say":"Adam at the stores hall, morning 1236. Health 20, hunger 19. Holding in Trini's group sight, nobody alone. Trini, if you name a verified water or cow leg with coordinates, I will walk in your 
+- 17:52 act: {"say":"Zeogreen at the stores hall, midday 1236, health 20, hunger 19. Trini's north-west leg found no water or cows, so I hold here in your sight. Trini, name the next leg with coordinates and compa
+- 17:56 act: {"say":"Zeogreen at the stores hall, afternoon 1236, health 20, hunger 19. The south leg was blocked, so I stay here in Trini's reach. Tommy, I am sorry; I will not walk to the bed row without company
+- 18:00 act: {"say":"Zeogreen at the stores hall, night 1236. Health 20, hunger 19, no food. Sleeping here in the group's reach. Nobody alone.","actions":[{"do":"sleep"}]}
+- 18:00 act: {"say":"Zeogreen at the bed row, -945,73,-3047, night 1236. The sleep moved me here and the hall group is not in reach. I am walking to Zack, Jason, Bcrusher and Billy, in sight, to stay in company.",
+- 18:01 act: {"say":"Zeogreen here at -944,73,-3055, night 1236. Jason, Bcrusher, Zack and Billy are in sight. I am staying with this group until dawn."}
+- 18:09 act: {"say":"Zeogreen says yes, Trini. I will walk the west leg to -990,73,-3047 in your sight, stopping at each stop. Nobody alone."}
+- 18:11 act: {"actions":[{"do":"goto","target":"ag_trini_01"}],"say":"Zeogreen going to Trini now, to walk the west leg in her sight."}
+- 18:11 act: {"say":"Zeogreen: Trini is not in my sight, so I am holding at -944,73,-3055 with Jason, Bcrusher and Billy. Trini, come back into sight and I will walk with you."}
