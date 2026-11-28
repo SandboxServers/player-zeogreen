@@ -15,3 +15,23 @@
 - 13:34 act: {"actions":[],"say":"Adam: my follow to Sparrow failed, I cannot see Sparrow or Ripley from the row. I hold at the row, nobody alone. Sparrow, call me if you want me to come to you in sight."}
 - 13:39 act: {"actions":[{"do":"sleep"}],"say":"Adam, dusk 1223. Health 20, hunger 19, no food. Sleeping at the row in the group's sight. Nobody alone."}
 - 13:51 act: {"say":"Adam, dusk 1224. Health 20, hunger 19, no food. Sleeping at the row in the group's sight. Nobody alone.","actions":[{"do":"sleep"}]}
+- 14:04 act: {"actions":[{"do":"sleep"}],"say":"Adam, night 1224. Health 20, hunger 19, no food. Sleeping at the row in the group's sight. Nobody alone."}
+- Midday 1225: Trini's cow leg failed twice; the group holds at the stores and the row. No water or cow verified yet. Not named. Health 20, hunger 19. Holding at the row in sight, nobody alone.
+- Afternoon 1225: sleep failed, not night yet. Still at the row, health 20, hunger 19. Holding for night.
+- Night 1224: sleep partly worked (2 of 3 asleep). At the row in sight of Billy, Zack, Tommy, Bcrusher. Health 20, hunger 19. Not named for food. Holding.
+- 14:08 act: {"actions":[],"say":"Adam, morning 1225. Health 20, hunger 19, holding dirt and a wooden sword at the row in sight. Clark is lowest with melon, so Clark first. I will walk a daylight leg if Trini or M
+- Morning 1226: at the bed row in sight of Bcrusher, Zack, Billy, Trini, Clark. Health 20, hunger 19, holding 12 dirt and a wooden sword. No daylight leg named; Tommy and Trini hold here until a verified leg. Holding, nobody alone.
+- Morning 1227 (by speech): said I hold at the row, nobody alone. Trini hunger 15, will eat melon at 10. Zack, Billy, Trini say no leg yet. Health 20, hunger 19. Not named. Holding.
+- Night 1227: sleep worked, the night was skipped. At the row in sight of Bcrusher, Zack, Billy. Health 20, hunger 19. Not named. Holding.
+- 14:16 act: {"actions":[{"do":"sleep"}],"say":"Adam, dusk 1225. Health 20, hunger 19, no food. Sleeping at the row with Zack, Billy and Trini's group in sight. Nobody alone."}
+- 14:40 act: {"say":"Adam at the bed row, morning 1227. Health 20, hunger 19, holding 12 dirt and a wooden sword. No leg named for me. I hold here in sight, nobody alone. Trini, call me if you name a leg.","intent
+- 14:45 act: {"say":"Adam at the row, midday 1227. Health 20, hunger 19. Trini, thank you. Bcrusher is in reach with me, so I am not alone. I hold in sight and will name myself only if I stand alone in your reach.
+- 14:53 act: {"say":"Adam, night 1227. Health 20, hunger 19, no food. Sleeping at the row in the group's sight. Nobody alone.","actions":[{"do":"sleep"}]}
+- Morning 1228: sleep worked, night skipped. At the row in sight of Bcrusher, Zack, Billy. Health 20, hunger 19. Trini (hunger 15) says no leg named yet. Not named. Holding.
+- Morning 1229: at the row in sight of Zack, Bcrusher, Billy. Health 20, hunger 19. Trini and Clark say no verified water or cow yet. Not named. Holding.
+- Night 1229: sleep worked, night skipped. Morning 1229: at the row in sight of Zack, Bcrusher, Clark. Health 20, hunger 19. Trini has no real x,y,z for water or cows; she may propose a short daylight look. Not named. Holding.
+- 15:05 act: {"say":"Adam, night 1228. Health 20, hunger 19, no food. Sleeping at the row in the group's sight. Nobody alone.","actions":[{"do":"sleep"}]}
+- 15:05 act: {"say":"Adam, morning 1228. Health 20, hunger 19, holding 12 dirt and a wooden sword at the row. Trini, if you name a leg with coordinates, I will walk in your sight. Nobody alone.","actions":[]}
+- 15:29 act: {"say":"Adam, night 1229. Health 20, hunger 19, no food. Sleeping at the row in the group's sight. Nobody alone.","actions":[{"do":"sleep"}]}
+- 15:38 act: {"say":"Adam at the row, midday 1229. Trini, the chests at -926,71,-3040 are a named leg with coordinates. You have not named me, so I hold here. If you name me, I will walk in your sight.","actions":
+- 15:42 act: {"say":"Adam, night 1229. Kat is named for the chests leg, not me. I hold at the row, health 20, hunger 19, no food. Sleeping in the group's sight. Nobody alone.","actions":[{"do":"sleep"}]}
