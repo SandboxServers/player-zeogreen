@@ -65,3 +65,5 @@
 - 18:09 act: {"say":"Zeogreen says yes, Trini. I will walk the west leg to -990,73,-3047 in your sight, stopping at each stop. Nobody alone."}
 - 18:11 act: {"actions":[{"do":"goto","target":"ag_trini_01"}],"say":"Zeogreen going to Trini now, to walk the west leg in her sight."}
 - 18:11 act: {"say":"Zeogreen: Trini is not in my sight, so I am holding at -944,73,-3055 with Jason, Bcrusher and Billy. Trini, come back into sight and I will walk with you."}
+- 18:19 act: {"say":"Adam here at the bed row, hunger 19, health 20. Holding still with the group in sight. I will not walk alone tonight."}
+- 18:27 act: {"say":"Zeogreen at the row, dawn 1238. Health 20, hunger 19, no food. Clark's melon goes to whoever is lowest; I am not. Holding in sight for Trini's named leg."}
