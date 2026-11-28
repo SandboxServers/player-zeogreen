@@ -72,3 +72,7 @@
 - Night 1240: sleep partly worked (2 of 3 asleep). At the row, Bcrusher and Billy in reach. Health 20, hunger 19. No leg named. Holding, nobody alone.
 - 19:09 act: {"say":"Adam, morning 1240. Health 20, hunger 19, no food. No leg named for me yet. Holding at the row with Bcrusher and Billy in sight, nobody alone.","actions":[]}
 - 19:17 act: {"say":"Adam, night 1240. Health 20, hunger 19, no food. Sleeping at the row in sight of Bcrusher and Billy. Nobody alone.","actions":[{"do":"sleep"}]}
+- 19:29 act: {"say":"Adam, dusk 1241. Health 20, hunger 19, no food. Sleeping at the row in sight of Bcrusher. Nobody alone.","actions":[{"do":"sleep"}]}
+- 19:33 act: {"actions":[{"do":"goto","target":"ag_bcrusher_01"}],"say":"Adam here at the bed row, night 1241. Health 20, hunger 19. Holding here in sight of Beverly. Nobody alone."}
+- 19:37 act: {"actions":[],"say":"Adam at the bed row, dawn 1241. Health 20, hunger 19, holding in sight of Beverly. Still waiting for a leg named with coordinates and company. Nobody alone."}
+- 19:54 act: {"actions":[{"do":"sleep"}],"say":"Adam sleeping at the bed row, night 1242. Health 20, hunger 19. In sight of Beverly. Nobody alone."}
