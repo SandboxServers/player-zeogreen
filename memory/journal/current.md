@@ -37,3 +37,6 @@
 - 15:42 act: {"say":"Adam, night 1229. Kat is named for the chests leg, not me. I hold at the row, health 20, hunger 19, no food. Sleeping in the group's sight. Nobody alone.","actions":[{"do":"sleep"}]}
 - 15:42 act: {"actions":[{"do":"use","at":{"x":-950,"y":73,"z":-3047}}],"say":"Adam, night 1229. Staying at the row in sight of Zack and Bcrusher, nobody alone. Sleeping by a bed."}
 - 15:42 act: {"actions":[{"do":"sleep"}]}
+- 15:47 say: {"text":"Adam, morning 1230. Health 20, hunger 19, holding 12 dirt and a wooden sword at the row in sight. Not named for a leg. Nobody alone."}
+- Morning 1230 (cycle): at the row with Zack, Bcrusher, Troi, Jason, Trini, Zeoblue, Billy in sight. Health 20, hunger 19. Jason and Billy walked the named leg to the row; no water or cow with coordinates yet. Not named. Holding, nobody alone.
+- 15:55 act: {"actions":[{"do":"sleep"}],"say":"Adam, night 1230. Health 20, hunger 19, no food. Sleeping at the row in the group's sight. Nobody alone."}
