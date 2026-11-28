@@ -89,3 +89,6 @@
 - 22:05 act: {"say":"Adam, at the row, day 1249. Health 20, hunger 19. I hold here with Beverly and Billy in sight. I will walk only on a leg named with real coordinates and company."}
 - 22:45 act: {"say":"Adam, at the row, day 1251, holding still. I walk only on a leg Trini or Data names with coordinates, in company."}
 - 23:30 act: {"actions":[{"do":"note","text":"Dawn 1253 at the bed row. Holding with Rocky, Beverly, Billy in sight. No leg named yet. Hunger 19, no food. Nobody alone."}],"say":"Adam at the row, dawn 1253. Holdin
+- 23:42 act: {"say":"Rocky, I have only the one wooden sword and dirt. I will keep the sword for now, but I can give you some dirt if it helps."}
+- 23:42 act: {"actions":[{"do":"sleep"}],"say":"Adam, night 1253. Health 20, hunger 19, no food. Sleeping at the row with Beverly, Billy and Bcrusher in sight. Nobody alone."}
+- 23:46 act: {"actions":[{"do":"give","to":"ag_zeoblue_01","item":"dirt","count":6}],"say":"Morning 1254. Rocky, I gave you 6 dirt. Still holding at the row with Bcrusher in reach. Nobody alone."}
