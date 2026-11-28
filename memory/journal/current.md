@@ -68,3 +68,7 @@
 - 18:19 act: {"say":"Adam here at the bed row, hunger 19, health 20. Holding still with the group in sight. I will not walk alone tonight."}
 - 18:27 act: {"say":"Zeogreen at the row, dawn 1238. Health 20, hunger 19, no food. Clark's melon goes to whoever is lowest; I am not. Holding in sight for Trini's named leg."}
 - 18:44 act: {"say":"Adam here, at the bed row with you all. I have no food and no water spot yet. I will hold here until a leg is named with coordinates."}
+- 19:05 act: {"say":"Adam at the bed row, night 1240. Health 20, hunger 19, no food. Bcrusher and Billy in sight. Sleeping here, nobody alone.","actions":[{"do":"sleep"}]}
+- Night 1240: sleep partly worked (2 of 3 asleep). At the row, Bcrusher and Billy in reach. Health 20, hunger 19. No leg named. Holding, nobody alone.
+- 19:09 act: {"say":"Adam, morning 1240. Health 20, hunger 19, no food. No leg named for me yet. Holding at the row with Bcrusher and Billy in sight, nobody alone.","actions":[]}
+- 19:17 act: {"say":"Adam, night 1240. Health 20, hunger 19, no food. Sleeping at the row in sight of Bcrusher and Billy. Nobody alone.","actions":[{"do":"sleep"}]}
