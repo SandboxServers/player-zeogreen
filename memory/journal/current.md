@@ -46,3 +46,4 @@
 - 16:20 act: {"say":"Adam, night 1231. Health 20, hunger 19, no food. Sleeping at the row with Zack and Bcrusher in sight. Nobody alone.","actions":[{"do":"sleep"}]}
 - 16:33 act: {"say":"Zeogreen at the row, dusk 1232, health 20, hunger 19. Holding in sight of Zack and Bcrusher. No leg named. Nobody alone."}
 - 16:57 act: {"actions":[{"do":"sleep"}],"say":"Zeogreen going to bed at the row, dusk 1233, in sight of Zack and Bcrusher. Nobody alone tonight."}
+- 17:13 act: {"say":"Zeogreen here at the row, daylight 1234, health 20, hunger 19. No real coordinates yet, so I walk no leg. I hold here in sight. Clark, Trini, if a route gets real coordinates, I will come in c
