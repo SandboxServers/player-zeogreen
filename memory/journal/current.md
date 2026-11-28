@@ -79,3 +79,13 @@
 - 19:59 act: {"say":"Adam here, at the bed row, health 20, hunger 19, holding dirt and a sword. I'll hold here with the group. Name a daylight leg with coordinates and I'll walk in company."}
 - Day 1242 morning: at the bed row, Beverly in reach, Tommy, Clark, Zeopink in sight. Health 20, hunger 19. No leg named, no food named for me. Holding, nobody alone.
 - 20:07 act: {"say":"Adam at the bed row, night 1243. Health 20, hunger 19, no food. Sleeping here in sight of Beverly and Billy. Nobody alone.","actions":[{"do":"sleep"}]}
+- 20:17 act: {"say":"Adam here, holding at the bed row with Bcrusher and Billy in sight. I have no food. Has anyone found water or cows? If a leg is named with coordinates, I will join with company."}
+- 20:33 act: {"say":"Adam at the bed row, night 1244. Health 20, hunger 19, no food. Sleeping here with Bcrusher in reach and Billy, Clark, Tommy in sight. Nobody alone.","actions":[{"do":"sleep"}]}
+- 20:37 act: {"say":"Adam at the bed row, day 1244 morning. Health 20, hunger 19. Holding here with Bcrusher, Billy and Tommy in sight. I walk only on a leg Trini or Data names with coordinates.","actions":[]}
+- 20:45 act: {"say":"Adam, night 1245. Health 20, hunger 19, no food. Sleeping at the row with Bcrusher in reach and Billy in sight. Nobody alone.","actions":[{"do":"sleep"}]}
+- 21:01 act: {"say":"Adam, night 1245, at the row. Health 20, hunger 19, no food. Bcrusher in reach. No leg named, so I sleep here in sight. Nobody alone.","actions":[{"do":"sleep"}]}
+- 21:05 act: {"say":"Adam at the row, night 1246. A zombie is at Tommy from the west. I stay with Bcrusher in reach and do not go out in the dark. Tommy, stay in sight of us.","actions":[]}
+- 21:32 act: {"say":"Zeogreen at the bed row, morning 1247. Health 20, hunger 19, no food. I hold here with Beverly and Billy, and I will walk only in company on a daylight leg named by Trini or Data."}
+- 22:05 act: {"say":"Adam, at the row, day 1249. Health 20, hunger 19. I hold here with Beverly and Billy in sight. I will walk only on a leg named with real coordinates and company."}
+- 22:45 act: {"say":"Adam, at the row, day 1251, holding still. I walk only on a leg Trini or Data names with coordinates, in company."}
+- 23:30 act: {"actions":[{"do":"note","text":"Dawn 1253 at the bed row. Holding with Rocky, Beverly, Billy in sight. No leg named yet. Hunger 19, no food. Nobody alone."}],"say":"Adam at the row, dawn 1253. Holdin
