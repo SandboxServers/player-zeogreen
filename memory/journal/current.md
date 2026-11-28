@@ -35,3 +35,5 @@
 - 15:29 act: {"say":"Adam, night 1229. Health 20, hunger 19, no food. Sleeping at the row in the group's sight. Nobody alone.","actions":[{"do":"sleep"}]}
 - 15:38 act: {"say":"Adam at the row, midday 1229. Trini, the chests at -926,71,-3040 are a named leg with coordinates. You have not named me, so I hold here. If you name me, I will walk in your sight.","actions":
 - 15:42 act: {"say":"Adam, night 1229. Kat is named for the chests leg, not me. I hold at the row, health 20, hunger 19, no food. Sleeping in the group's sight. Nobody alone.","actions":[{"do":"sleep"}]}
+- 15:42 act: {"actions":[{"do":"use","at":{"x":-950,"y":73,"z":-3047}}],"say":"Adam, night 1229. Staying at the row in sight of Zack and Bcrusher, nobody alone. Sleeping by a bed."}
+- 15:42 act: {"actions":[{"do":"sleep"}]}
