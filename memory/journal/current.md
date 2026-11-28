@@ -67,3 +67,4 @@
 - 18:11 act: {"say":"Zeogreen: Trini is not in my sight, so I am holding at -944,73,-3055 with Jason, Bcrusher and Billy. Trini, come back into sight and I will walk with you."}
 - 18:19 act: {"say":"Adam here at the bed row, hunger 19, health 20. Holding still with the group in sight. I will not walk alone tonight."}
 - 18:27 act: {"say":"Zeogreen at the row, dawn 1238. Health 20, hunger 19, no food. Clark's melon goes to whoever is lowest; I am not. Holding in sight for Trini's named leg."}
+- 18:44 act: {"say":"Adam here, at the bed row with you all. I have no food and no water spot yet. I will hold here until a leg is named with coordinates."}
