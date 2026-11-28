@@ -40,3 +40,9 @@
 - 15:47 say: {"text":"Adam, morning 1230. Health 20, hunger 19, holding 12 dirt and a wooden sword at the row in sight. Not named for a leg. Nobody alone."}
 - Morning 1230 (cycle): at the row with Zack, Bcrusher, Troi, Jason, Trini, Zeoblue, Billy in sight. Health 20, hunger 19. Jason and Billy walked the named leg to the row; no water or cow with coordinates yet. Not named. Holding, nobody alone.
 - 15:55 act: {"actions":[{"do":"sleep"}],"say":"Adam, night 1230. Health 20, hunger 19, no food. Sleeping at the row in the group's sight. Nobody alone."}
+- 16:00 act: {"say":"Adam here at the row, morning 1230. Health 20, hunger 19. Holding still in your sight. Nobody alone. Once a leg is named with coordinates, I will walk it."}
+- 16:08 act: {"say":"Adam, dusk 1231. Health 20, hunger 19, no food. Sleeping at the row in the group's sight. Nobody alone.","actions":[{"do":"sleep"}]}
+- 16:12 act: {"say":"Adam at the row, morning 1231. Health 20, hunger 19. Trini, I am not alone, Zack and Bcrusher are in reach. Holding for a named leg. Billy, come to the row in sight."}
+- 16:20 act: {"say":"Adam, night 1231. Health 20, hunger 19, no food. Sleeping at the row with Zack and Bcrusher in sight. Nobody alone.","actions":[{"do":"sleep"}]}
+- 16:33 act: {"say":"Zeogreen at the row, dusk 1232, health 20, hunger 19. Holding in sight of Zack and Bcrusher. No leg named. Nobody alone."}
+- 16:57 act: {"actions":[{"do":"sleep"}],"say":"Zeogreen going to bed at the row, dusk 1233, in sight of Zack and Bcrusher. Nobody alone tonight."}
