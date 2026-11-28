@@ -76,3 +76,6 @@
 - 19:33 act: {"actions":[{"do":"goto","target":"ag_bcrusher_01"}],"say":"Adam here at the bed row, night 1241. Health 20, hunger 19. Holding here in sight of Beverly. Nobody alone."}
 - 19:37 act: {"actions":[],"say":"Adam at the bed row, dawn 1241. Health 20, hunger 19, holding in sight of Beverly. Still waiting for a leg named with coordinates and company. Nobody alone."}
 - 19:54 act: {"actions":[{"do":"sleep"}],"say":"Adam sleeping at the bed row, night 1242. Health 20, hunger 19. In sight of Beverly. Nobody alone."}
+- 19:59 act: {"say":"Adam here, at the bed row, health 20, hunger 19, holding dirt and a sword. I'll hold here with the group. Name a daylight leg with coordinates and I'll walk in company."}
+- Day 1242 morning: at the bed row, Beverly in reach, Tommy, Clark, Zeopink in sight. Health 20, hunger 19. No leg named, no food named for me. Holding, nobody alone.
+- 20:07 act: {"say":"Adam at the bed row, night 1243. Health 20, hunger 19, no food. Sleeping here in sight of Beverly and Billy. Nobody alone.","actions":[{"do":"sleep"}]}
