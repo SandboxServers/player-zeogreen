@@ -5,3 +5,5 @@
 - 21:03 act: {"actions":[{"do":"sleep"}]}
 - 21:05 act: {"actions":[{"do":"goto","target":{"x":-948,"y":73,"z":-3060}}],"say":"Night is here. I'm staying at the bed row with the group. Bow sounds to the northeast, so I'll rest here."}
 - 21:05 act: {"actions":[{"do":"write_sign","text":"Adam: bed row, in company"}]}
+- 21:05 say: {"text":"Staying at the bed row with the group tonight. Heard a bow to the northeast; I'm not moving in the dark."}
+- 21:10 act: {"actions":[{"do":"sleep"}],"say":"Staying in the bed row with the group for the night. No walking in the dark."}
