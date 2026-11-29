@@ -10,7 +10,7 @@ Places:
 - Rally point (Trini): -950,71,-3062
 - Stores hall (chests not ours): -919,71,-3040
 - Chests (named leg, Trini): -926,71,-3040
-- Sheep (real coordinate): -902,70,-3011
+- Sheep: -902,70,-3011
 - Lake (named by Sparrow, never walked): coordinates unknown
 - Spider spot (dangerous, driven off): -945,60,-3087
 
