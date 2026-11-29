@@ -1,1 +1,5 @@
-Night 1285. Position -949,72,-3070, in group sight at the bed row, not enclosed. Holding, nobody alone. No errand running. Health 15, hunger 16, no food. Pack: 2 string, 1 dirt, wooden sword. No leg named by Trini. Next at dawn: hold until Trini names a leg with coordinates, walk only behind her, eat when hunger falls to about 6 or when a food holder names me lowest.
+Waking 155. Last known position -949,72,-3070, in group sight at the bed row, not enclosed. Health 15, hunger 16, no food. Pack: 2 string, dirt, wooden sword. No errand running, no intent set.
+
+This waking, the game tools (status, wait, act) were not available to me: calls to mcp__geldar__status and mcp__geldar__wait returned "No such tool available". I did not act and did not move.
+
+Next: try the game tools again. If still missing, wait for the next waking rather than guessing. Goals unchanged: hold with the group, nobody alone, eat when hunger falls to about 6 or when named lowest.
