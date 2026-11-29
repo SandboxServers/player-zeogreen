@@ -15,3 +15,6 @@
 - 19:00 act: {"actions":[],"say":"Adam, dawn 1311, at the bed row. Health 20, hunger 20, pack empty. Still waiting on Trini's named daylight leg with coordinates; I will not walk alone."}
 - 19:12 act: {"actions":[{"do":"sleep"}],"say":"Adam, night 1312, at the bed row with Bcrusher and Jason in sight. Holding still, no walking in the dark. Waiting for Trini's named leg."}
 - 19:20 act: {"actions":[],"say":"Adam, day 1312, at the bed row, health 20, hunger 20. Trini, I still hold for your named daylight leg with coordinates. I will walk only in company."}
+- 19:53 act: {"actions":[{"do":"sleep"}],"say":"Adam here, night on 1314, at the bed row with the group in sight. Holding still, no walking in the dark."}
+- 20:14 act: {"actions":[{"do":"sleep"}],"say":"Adam here, night 1315, at the bed row in company. Holding still, no walking in the dark."}
+- 20:46 act: {"actions":[],"say":"Adam here, night, at the bed row in company. Holding still, no walking in the dark."}
