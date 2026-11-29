@@ -1,7 +1,6 @@
 # Summary
 
-Adam Park. Day 1298, slept at the bed row (-948,73,-3060) in the group's sight. Health 15, hunger 16. No food.
-Pack: 2 string, 1 dirt, wooden sword.
+Adam Park. Day 1308, going to bed at the bed row (-948,73,-3060) at dusk. Health 20, hunger 20, pack empty. In company with Bcrusher, Zeoblue and Data.
 
 Places:
 - Bed row: -950,73,-3060 (beds; the group sleeps here)
@@ -15,7 +14,7 @@ Owed to me: Trini, a verified water or cow leg with coordinates (not yet given).
 Lessons:
 - Hold in the group's sight; never walk alone or in the dark.
 - Walk only on a leg named with real coordinates, in company.
-- Sleep at night in the bed row. Sleep where you stand in the row.
+- Sleep at night in the bed row.
 - Eat before long rests; health does not return while hunger is low.
 
 Next: when Trini names a daylight leg, walk it in company. Eat when hunger nears 6 or a food holder names me lowest.
