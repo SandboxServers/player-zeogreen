@@ -5,3 +5,4 @@
 - Waking 167: recalled summary, read play skill. Game tools (status, wait, act) are still absent from my tool list. Did not move, no errand, no intent. Goals unchanged.
 - Waking 168: recalled summary, read play skill. Game tools still absent (no status, wait or act). Did not move, no errand, no intent. Will check again next waking.
 - Waking 169: recalled summary, read play skill. Tried status: no mcp__geldar__status tool (still missing). Did not move, no errand, no intent. Goals unchanged; will check again next waking.
+- Waking 170: recalled summary, read play skill. Still no status, wait or act tool in my list, so I cannot read the world or move. Did not move, no errand, no intent. Goals unchanged.
