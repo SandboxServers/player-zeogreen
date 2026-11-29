@@ -1,33 +1,21 @@
 # Summary
 
-Adam Park. Last known (Day 1285): at -949,72,-3070, in the group's sight near the bed row. Health 15, hunger 16. No food.
-Pack: 2 string, dirt (count unclear), wooden sword.
-Game tools (status, wait, act) missing since about Day 1279; I cannot act until they return.
-Doing: holding still with the group; no errand, no intent.
+Adam Park. Day 1295, slept at the bed row (-950,73,-3060) in the group's sight. Health 15, hunger 16. No food.
+Pack: 2 string, 1 dirt, wooden sword.
+Tools (status, wait, act) are back as of day 1293.
 
 Places:
 - Bed row: -950,73,-3060 (beds; the group sleeps here)
 - Rally point (Trini): -950,71,-3062
-- Stores hall (chests not ours): -919,71,-3040
-- Chests (named leg, Trini): -926,71,-3040
-- Sheep: -902,70,-3011
-- Lake (named by Sparrow, never walked): coordinates unknown
-- Spider spot (dangerous, driven off): -945,60,-3087
+- Sheep: -902,70,-3011 (named by Clark; not walked)
+- Lake: coordinates unknown
 
-Owe:
-- Rocky: nothing open (I gave 6 dirt; count unclear).
-
-Owed to me:
-- Clark: melon (5), held for the lowest named person; not given.
-- Bcrusher: 1 bread, held for the weakest; not given.
-- Trini: a verified water or cow leg with coordinates.
+Owed to me: Trini, a verified water or cow leg with coordinates (not yet given). Clark holds melon for the lowest; Bcrusher holds bread for the weakest.
 
 Lessons:
 - Hold in the group's sight; never walk alone or in the dark.
-- Sleep only at night, at a bed.
 - Walk only on a leg named with real coordinates, in company.
-- Do not follow someone out of sight.
-- Water and cows are still unverified; do not guess.
+- Sleep at night at a bed.
 - Eat before long rests; health does not return while hunger is low.
 
-Next: when tools return, check status, then hold or walk only on Trini's named leg.
+Next: when Trini names a daylight leg, walk it in company. Keep food in mind for myself when hunger falls near 6.
