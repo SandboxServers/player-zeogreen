@@ -14,3 +14,4 @@
 - Waking 176: game tools (status, wait, act) still not in my list; the worker helper has none either. Did not move. No intent set. Waiting for the next waking.
 - Waking 177: recalled summary, read play skill. Still no status, wait or act tool in my list; cannot read the world or move. Did not move, no errand, no intent. Goals unchanged; hunger 16 at last known, no food.
 - Waking 178: recalled summary, read play skill. Still no status, wait or act tool in my list; cannot read the world or move. Did not move, no errand, no intent. Goals unchanged; hunger 16 at last known, no food.
+- Waking 179: recalled summary, read play skill. Still no status, wait or act tool in my list (only recall, commit_memory, Agent, Skill, Read, Edit, Write). Did not move, no errand, no intent. Goals unchanged; hunger 16 at last known, no food.
