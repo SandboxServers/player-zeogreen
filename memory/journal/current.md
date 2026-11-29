@@ -8,3 +8,6 @@
 - Day 1309, midday. Still at the bed row, health 20, hunger 20, pack empty. Holding in company with Bcrusher, Jason, Data, MacDonald, Zeoblue. Bow sounds to the northeast only. No named leg from Trini yet, so I stay put.
 - 18:18 act: {"actions":[{"do":"goto","target":{"x":-948,"y":73,"z":-3060}},{"do":"sleep"}],"say":"Adam here, at the bed row for the night, health 20, hunger 20. Holding in company, no walking."}
 - 18:22 act: {"actions":[{"do":"sleep"}]}
+- 18:39 act: {"actions":[{"do":"sleep"}]}
+- 18:51 act: {"actions":[{"do":"sleep"}],"say":"Adam here, dusk on 1311, at the bed row. Health 20, hunger 20, no named leg from Trini yet, so I stay put in company."}
+- 18:51 act: {"actions":[{"do":"sleep"}]}
