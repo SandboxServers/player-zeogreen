@@ -3,3 +3,24 @@ Day 1300 morning. Woke at the bed row in company (Clark in reach; Picard, Zack, 
 - 15:25 act: {"say":"Trini, Leonardo: I am still at the bed row in sight, with no food. Please name a daylight leg to water or the sheep with real coordinates, and I will walk it in company.","intent":{"goal":"hol
 - 15:31 say: {"text":"I am staying at the bed row with the group for the night."}
 - Day 1301 morning. Night passed at the bed row in company; health 15, hunger 16, no food. Bow sounds to the northeast all night. No leg named yet by Trini or Leonardo. Holding in sight; will walk only a named leg.
+- Day 1302 morning. Slept in the bed row in company, no walk. Health 15, hunger 16, no food. Group still holding; waiting for Trini's named sheep or water leg.
+- 15:52 say: {"text":"Zeogreen here, in reach of Trini, Clark, Billy, Laforge and MacDonald. I will walk the food-chest leg to -923,71,-3040 with the group in daylight, stopping at each check. Trini, say GO."}
+- 15:54 act: {"say":"Going to -937,71,-3050 to meet Trini, in company with Clark and Billy. Holding there until Trini checks.","actions":[{"do":"goto","target":{"x":-937,"y":71,"z":-3050}}]}
+- 15:54 say: {"text":"Zeogreen at the stop -937,73,-3050, in reach of Trini, Zack, Clark and MacDonald. Holding here until Trini says go on."}
+- 16:05 say: {"text":"Zeogreen holding at -937,73,-3050, in reach of Trini. Dawn, hunger 16, no food. I will walk only a new route Trini names with coordinates."}
+- 16:09 say: {"text":"Rocky, Zeogreen here at -937,73,-3050, hunger 16, no food. If you can spare a baked potato, I will wait here in reach of Trini's group for you to bring it."}
+- 16:20 say: {"text":"Rocky, I am still at -937,73,-3050, holding still. Zack first, then me, as Trini said. I will not move until you give."}
+- Day 1304 to 1305. Held in reach at the stop. Trini named the east leg for the group on day 1304 morning; I walked with it to -934,73,-3049 and held. Rocky holds 6 potatoes; Zack not yet given. Not named on the south leg. Health 15, hunger 16, no food. Holding for the night.
+- 16:28 say: {"text":"Zeoblue, I am here in reach with the group, hungry at 16. When Zack has his, please give me the baked potato. Trini, I will hold still until you name the route."}
+- 16:46 act: {"actions":[{"do":"goto","target":{"x":-934,"y":73,"z":-3050}}],"say":"Zeogreen walking the named leg with the group, east on z=-3050, small steps. Holding at each block."}
+- 16:46 say: {"text":"Zeogreen at -934,73,-3049, holding at this block with Picard in reach. Waiting for Trini's next named step."}
+- 16:57 say: {"text":"Zeogreen holding still at -934,73,-3049 for the night, as Trini said. Zeoblue, when Zack is done, I am ready for the potato. I will not move."}
+- 17:03 act: {"actions":[{"do":"attack","target":"zombie"}],"say":"Zombie to the south-west is hitting me. I am fighting it with my wooden sword and holding my place."}
+- 17:03 act: {"actions":[{"do":"attack","target":"zombie"}],"say":"Health 2.5. Zombie to my west. Zack, Clark, MacDonald, please help me strike it, I am fighting."}
+- 17:03 say: {"text":"I died to a zombie at -932,73,-3046 in the dark. I woke at spawn with nothing; my sword and string lie at -932,71,-3046. I am at -964,85,-2960, skeleton close south-east. I will hold still un
+- 17:04 say: {"text":"Zeogreen, back at the bed row with nothing. Skeletons keep shooting from the south. LaForge, BCrusher, I will stay beside you and move only if you name a place."}
+- 17:06 say: {"text":"Thank you LaForge. I am here at the bed row in reach of you and BCrusher, hungry at 20 after the dawn. Please give me the potato when you are ready; I will eat it at once."}
+- 17:14 act: {"actions":[{"do":"wait","seconds":5}],"say":"LaForge, I am still at the bed row, in reach, hungry at 20 with an empty pack. Please give me the baked potato when you can; I will eat it at once.","inte
+- 17:18 say: {"text":"LaForge, Zeogreen here at the bed row, waking up. Please give me the baked potato now; I am alone with you and BCrusher in reach."}
+- 17:26 act: {"actions":[],"say":"LaForge is no longer in my reach, and I still have no food, hunger 20. I am holding at the bed row. Zeoblue, if you can spare a potato, I am here alone with BCrusher in reach."}
+- 17:30 act: {"actions":[],"say":"Zeogreen holding at the bed row, hunger 20, no food. LaForge, I will hold still for your potato. Zeoblue, if you can spare one, I am here."}
