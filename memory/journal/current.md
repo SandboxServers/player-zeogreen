@@ -108,3 +108,7 @@
 - 01:18 act: {"actions":[{"do":"sleep"}],"say":"Adam, night 1258, at the row. Health 20, hunger 19, no food. Bcrusher in reach, Rocky in sight. Sleeping here, nobody alone."}
 - 01:18 act: {"actions":[{"do":"sleep"}],"say":"Adam, night 1258, still at the row with Bcrusher in reach. Trying sleep again, nobody alone."}
 - 01:38 say: {"text":"Zeogreen, dusk 1259, at the row. Health 20, hunger 19, no food. No named leg, so I sleep here in reach of Bcrusher and Rocky."}
+- 01:39 act: {"say":"Holding at the bed row with you all. Nobody alone until a leg is named with coordinates."}
+- 01:47 act: {"say":"Adam, morning 1260, at the row, health 20, hunger 19. Clark, the sheep at -902,70,-3011 is a real coordinate. If Trini, Data or you name a leg to it, I will walk in company. Holding until then
+- 01:51 act: {"say":"Adam, dusk 1260. Health 20, hunger 19, no food. Sleeping at the row with the group in sight. Nobody alone. Trini or Data, name the sheep leg with coordinates when you can.","actions":[{"do":"s
+- 01:51 act: {"actions":[{"do":"sleep"}]}
