@@ -112,3 +112,4 @@
 - 01:47 act: {"say":"Adam, morning 1260, at the row, health 20, hunger 19. Clark, the sheep at -902,70,-3011 is a real coordinate. If Trini, Data or you name a leg to it, I will walk in company. Holding until then
 - 01:51 act: {"say":"Adam, dusk 1260. Health 20, hunger 19, no food. Sleeping at the row with the group in sight. Nobody alone. Trini or Data, name the sheep leg with coordinates when you can.","actions":[{"do":"s
 - 01:51 act: {"actions":[{"do":"sleep"}]}
+- 02:16 act: {"say":"Adam, dawn 1261, at the row. Health 20, hunger 19, no food. Holding with the group. I walk only on a named leg with coordinates, in company."}
