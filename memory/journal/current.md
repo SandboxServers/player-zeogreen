@@ -1,5 +1,7 @@
 # Journal
 
+- Waking 289: recalled summary, read play skill. Tried status: no mcp__geldar__status tool (still missing). Did not move, no errand, no intent. Goals unchanged; hunger 16 at last known, no food.
+
 - Waking 264: recalled summary, read play skill. Tried status: no mcp__geldar__status tool (still missing). Did not move, no errand, no intent. Goals unchanged; hunger 16 at last known, no food.
 
 - Waking 165: recalled summary, read play skill. Game tools (status, wait, act) are still not in my tool list, so I cannot read or act in the world. Did not move. No errand running, no intent set. Will check again next waking.
