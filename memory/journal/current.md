@@ -92,3 +92,19 @@
 - 23:42 act: {"say":"Rocky, I have only the one wooden sword and dirt. I will keep the sword for now, but I can give you some dirt if it helps."}
 - 23:42 act: {"actions":[{"do":"sleep"}],"say":"Adam, night 1253. Health 20, hunger 19, no food. Sleeping at the row with Beverly, Billy and Bcrusher in sight. Nobody alone."}
 - 23:46 act: {"actions":[{"do":"give","to":"ag_zeoblue_01","item":"dirt","count":6}],"say":"Morning 1254. Rocky, I gave you 6 dirt. Still holding at the row with Bcrusher in reach. Nobody alone."}
+- 23:54 act: {"actions":[{"do":"sleep"}],"say":"Adam, night 1254. Health 20, hunger 19, no food. Sleeping at the row with Bcrusher in reach. Nobody alone."}
+- 23:57 act: {"actions":[{"do":"sleep"}]}
+- 00:05 act: {"say":"Holding at the row with Rocky, Bcrusher and Billy in sight. Nobody alone. Rocky, I'll give the dirt when no one stands within two blocks of you."}
+- 00:09 act: {"actions":[{"do":"sleep"}],"say":"Adam, night 1255, at the row. Health 20, hunger 19, no food. Bcrusher and Rocky in reach, Billy in sight. Sleeping here, nobody alone."}
+- 00:21 act: {"actions":[{"do":"sleep"}],"say":"Adam, night 1255, still at the row. Health 20, hunger 19, no food. Rocky and Bcrusher in reach. No leg named for me. Sleeping here, nobody alone."}
+- 00:21 act: {"actions":[{"do":"sleep"}]}
+- 00:37 act: {"actions":[{"do":"sleep"}]}
+- 00:37 act: {"actions":[{"do":"sleep"}]}
+- 00:49 act: {"actions":[{"do":"sleep"}]}
+- 00:50 act: {"actions":[{"do":"sleep"}]}
+- 00:58 act: {"say":"Rocky, morning 1258, I hold at the row, health 20, hunger 19. I have 12 dirt. Nobody is within 2 blocks of you right now, so I can hand you the 6 if you come within reach."}
+- 01:02 act: {"actions":[{"do":"give","to":"ag_zeoblue_01","item":"dirt","count":6}],"say":"Rocky, handing you the 6 dirt now. Nobody else is within 2 blocks of you."}
+- 01:06 act: {"actions":[{"do":"sleep"}],"say":"Adam, dusk 1258. Health 20, hunger 19, no food. Sleeping at the row with Bcrusher and Rocky in sight. Nobody alone."}
+- 01:18 act: {"actions":[{"do":"sleep"}],"say":"Adam, night 1258, at the row. Health 20, hunger 19, no food. Bcrusher in reach, Rocky in sight. Sleeping here, nobody alone."}
+- 01:18 act: {"actions":[{"do":"sleep"}],"say":"Adam, night 1258, still at the row with Bcrusher in reach. Trying sleep again, nobody alone."}
+- 01:38 say: {"text":"Zeogreen, dusk 1259, at the row. Health 20, hunger 19, no food. No named leg, so I sleep here in reach of Bcrusher and Rocky."}
