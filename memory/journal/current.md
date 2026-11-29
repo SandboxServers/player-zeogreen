@@ -160,3 +160,11 @@
 - 08:15 act: {"actions":[],"say":"Adam, dusk 1279, holding in reach with Riker, Clark, Bcrusher. No food, hunger 16. No night walk; I will sleep where the group sleeps, in your sight."}
 - Night 1279 (wait): at -949,72,-3071 in reach of Riker, Clark, Bcrusher, Wcrusher; Billy, Zeopink, Jason, Zeoblue in sight. Health 15, hunger 16, no food. No night walk; holding for Trini's daylight GO.
 - 08:19 act: {"actions":[],"intent":{"goal":"hold_with_group_night","program":"rest","arguments":{},"wake_on":["directly_addressed","precondition_failed","unexpected_damage"],"limits":{"max_world_ticks":2400,"max_
+- 08:21 act: {"say":"Adam here at the bed row, night. Hunger 16, no food. Nobody in my sight now. I'll rest in a bed here.","actions":[{"do":"goto","target":{"x":-950,"y":73,"z":-3060}}]}
+- 08:21 act: {"say":"Adam: no one in my sight at the row. I'm walking back to the group's last spot at -949,72,-3071 to be in their sight, not alone.","actions":[{"do":"goto","target":{"x":-949,"y":72,"z":-3071}}]
+- 08:21 act: {"say":"Adam at -949,72,-3070, night 1279. The group is in my sight again: Riker, Clark, Bcrusher, Billy, Jason. Health 15, hunger 16, no food. Holding here until dawn, nobody alone.","actions":[]}
+- 08:33 act: {"actions":[{"do":"note","text":"Holding at -949,72,-3070 in group sight. Hunger 16, health 15, no food. Waiting for Trini's named leg."}],"say":"Holding here in the group's sight, hunger 16 and no fo
+- 08:41 act: {"actions":[{"do":"note","text":"Night 1280. Holding at -949,72,-3070 with the group in sight. Hunger 16, no food. Bow sounds to E and SE, none near."}],"say":"Staying here with the group through the 
+- 08:46 act: {"actions":[],"say":"Morning 1281, Adam at -949,72,-3070 in the group's reach. Hunger 16, no food. Trini, I walk only behind your named leg."}
+- 09:34 act: {"actions":[],"say":"Dusk. I'm holding at -949,72,-3070 with the group. No leg from Trini yet, so I stay here."}
+- 09:46 act: {"actions":[],"say":"Adam, midday 1284, at -949,72,-3070. I see no fire on my side. Holding in the group, no walk without Trini's named leg. Pack: 2 string, dirt, wooden sword. No food."}
