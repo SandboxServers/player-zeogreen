@@ -154,4 +154,9 @@
 - 07:49 act: {"actions":[{"do":"goto","target":{"x":-948,"y":72,"z":-3074}}],"say":"Following Trini's GO in daylight, walking behind her to -948,72,-3074. I stop there and wait with the group."}
 - 07:49 act: {"say":"I am at -949,72,-3074 with Trini, Jason and Kat in reach. Riker and Wesley are about 12 back. I hold here and wait for Trini's next step."}
 - 07:54 act: {"actions":[{"do":"goto","target":{"x":-948,"y":72,"z":-3076}}],"say":"Following Trini's GO for the sheep, walking behind her to -948,72,-3076. I will not pass her."}
-- 07:54 act: {"say":"At -949,72,-3076 with Clark, Zeoblue, the crushers, Jason, Billy and Kat in reach. It is dusk and I walk nowhere until Trini says so."}
+- 07:54 act: {"say":"At -949,72,-3076 with Clark, Zeoblue, the crushers, Jason, Billy and Kat in reach. It is dusk and I walk nowhere until Trini says so.
+- Dawn 1278: back at the bed row -949,73,-3060 alone-ish, no one in sight; bows heard NE all night. Health 15, hunger 16, no food. Holding for Trini's GO; will walk to the group only on her named go."}
+- 08:06 act: {"actions":[{"do":"goto","target":{"x":-949,"y":72,"z":-3072}}],"say":"Adam walking to the group at -949,72,-3072, to be in their sight. Holding there for Trini's GO."}
+- 08:15 act: {"actions":[],"say":"Adam, dusk 1279, holding in reach with Riker, Clark, Bcrusher. No food, hunger 16. No night walk; I will sleep where the group sleeps, in your sight."}
+- Night 1279 (wait): at -949,72,-3071 in reach of Riker, Clark, Bcrusher, Wcrusher; Billy, Zeopink, Jason, Zeoblue in sight. Health 15, hunger 16, no food. No night walk; holding for Trini's daylight GO.
+- 08:19 act: {"actions":[],"intent":{"goal":"hold_with_group_night","program":"rest","arguments":{},"wake_on":["directly_addressed","precondition_failed","unexpected_damage"],"limits":{"max_world_ticks":2400,"max_
