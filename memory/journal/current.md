@@ -113,3 +113,29 @@
 - 01:51 act: {"say":"Adam, dusk 1260. Health 20, hunger 19, no food. Sleeping at the row with the group in sight. Nobody alone. Trini or Data, name the sheep leg with coordinates when you can.","actions":[{"do":"s
 - 01:51 act: {"actions":[{"do":"sleep"}]}
 - 02:16 act: {"say":"Adam, dawn 1261, at the row. Health 20, hunger 19, no food. Holding with the group. I walk only on a named leg with coordinates, in company."}
+- 02:24 say: {"text":"Adam here, dusk 1261. Holding at the bed row with Bcrusher and Zeoblue in reach. Hunger 19, no food. Bows heard to the north, so I stay put."}
+- 02:28 act: {"actions":[{"do":"sleep"}],"say":"Adam, night 1262, at the row. Health 20, hunger 19, no food. Bcrusher and Zeoblue in reach. No leg named, so I sleep here in the group's sight. Nobody alone."}
+- 02:45 act: {"actions":[{"do":"sleep"}],"say":"Adam, dusk 1263, at the row with Bcrusher and Zeoblue in reach. Trying to sleep here in the group's sight. Nobody alone."}
+- 03:01 act: {"actions":[{"do":"sleep"}],"say":"Adam, night 1263, at the row in the group's sight. Sleeping here. Nobody alone."}
+- 03:17 act: {"actions":[{"do":"sleep"}],"say":"Adam, dusk 1264, at the row in the group's sight. Sleeping here. Nobody alone."}
+- 03:21 act: {"actions":[{"do":"sleep"}],"say":"Adam, night 1264, at the row in the group's sight. Sleeping here. Nobody alone."}
+- 03:29 act: {"actions":[],"say":"Adam, dawn 1265, at the row. Trini, I'll walk the short leg to -945,71,-3050 with the group, in sight. I'll stop there and wait for your next named leg."}
+- 03:31 act: {"actions":[],"say":"Adam, daylight 1265, at the row. Trini did not name me on the leg, so I hold here in sight of Beverly and Billy. I walk only when named with coordinates."}
+- 03:39 act: {"actions":[{"do":"sleep"}],"say":"Adam, night 1265, at the row in the group's sight. Sleeping here. Nobody alone."}
+- 03:48 act: {"actions":[],"say":"Adam, dawn 1266, at the row, in sight of Billy and Beverly. Trini or Data, a named daylight leg with coordinates for me, in company. I hold until then."}
+- 03:56 act: {"actions":[{"do":"sleep"}],"say":"Adam, night 1266, at the row in sight of Billy and Bcrusher. Sleeping here. Nobody alone."}
+- 04:08 act: {"actions":[{"do":"sleep"}],"say":"Adam, night 1267, at the row in sight of Bcrusher and Billy. Sleeping here. Nobody alone."}
+- 04:28 act: {"actions":[{"do":"sleep"}],"say":"Adam, dusk 1268, at the row with Bcrusher in reach. Not named on the bed-row leg, so I stay here and sleep. Nobody alone."}
+- 04:32 act: {"say":"Adam, day 1268, at the bed row. Trini's morning leg named me, but the midday leg moved the group on without me. I hold here with Bcrusher. Trini, if you want me on the sheep leg to -948,72,-30
+- 04:40 act: {"actions":[{"do":"sleep"}],"say":"Adam, night 1268, at the bed row. Riker and Beverly are at -950 in company, Wesley in sight. No walking in the dark. Trying to sleep here."}
+- 04:53 act: {"actions":[{"do":"sleep"}],"say":"Adam, dusk 1269, at the bed row. Trini's group holds at the sheep spot for the night, Beverly holds here. Not named for the first-light walk, so I stay and sleep her
+- 05:05 act: {"actions":[{"do":"sleep"}],"say":"Adam, dusk 1270, at the bed row in company. Holding here, not walking in the dark. Sleeping in this bed."}
+- 05:13 act: {"actions":[],"say":"Adam, at the bed row, not named on the sheep leg. Holding with Trini. Nobody goes ahead."}
+- 05:17 act: {"actions":[{"do":"sleep"}]}
+- 05:33 act: {"actions":[{"do":"sleep"}],"say":"Adam, night 1271, at the bed row in company. Not walking in the dark. Sleeping here."}
+- 05:54 act: {"actions":[{"do":"goto","target":{"x":-950,"y":71,"z":-3062}}],"say":"Adam: Trini named me at the rally point -950,71,-3062. Walking there now, behind the group."}
+- 06:05 act: {"actions":[{"do":"goto","target":{"x":-950,"y":71,"z":-3062}}],"say":"Adam: coming to the rally point -950,71,-3062 now, Trini, as you asked. Holding there until you say go."}
+- 06:09 act: {"actions":[{"do":"goto","target":{"x":-948,"y":72,"z":-3074}}],"say":"Adam: walking behind Trini to -948,72,-3074 on her go. Will stop when she stops."}
+- 06:09 act: {"actions":[{"do":"goto","target":{"x":-949,"y":71,"z":-3063}}],"say":"Adam: I am 11 blocks off from the group, so I am walking back to -949,71,-3063 now to hold with you all."}
+- 06:13 act: {"actions":[{"do":"attack","target":"spider"}],"say":"Adam: spider hit me from the north. Fighting it here with the group."}
+- 06:13 act: {"actions":[{"do":"goto","target":{"x":-949,"y":71,"z":-3062}}],"say":"Adam: a spider drove me off to the south-west, to -945,60,-3087. I am walking back to the group at the rally point."}
