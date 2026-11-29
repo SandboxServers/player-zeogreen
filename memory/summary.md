@@ -1,9 +1,9 @@
 # Summary
 
-Adam Park. Day 1308, going to bed at the bed row (-948,73,-3060) at dusk. Health 20, hunger 20, pack empty. In company with Bcrusher, Zeoblue and Data.
+Adam Park. Day 1318, asleep at the bed row (-948,73,-3060) at night. Health 20, hunger 20, pack empty. In company with Bcrusher, Lewis, Troi, Jason, Zeoyellow, Riker.
 
 Places:
-- Bed row: -950,73,-3060 (beds; the group sleeps here)
+- Bed row: -948,73,-3060 (beds; the group sleeps here)
 - Rally point (Trini): -950,71,-3062
 - Sheep: -902,70,-3011 (named by Clark; not walked)
 - Cow (Troi's, unverified): -1012,80,-2970 (sighted by Bcrusher)
@@ -17,4 +17,4 @@ Lessons:
 - Sleep at night in the bed row.
 - Eat before long rests; health does not return while hunger is low.
 
-Next: when Trini names a daylight leg, walk it in company. Eat when hunger nears 6 or a food holder names me lowest.
+Next: at first daylight, when Trini names a leg, walk it in company. Eat when hunger nears 6 or a food holder names me lowest.
