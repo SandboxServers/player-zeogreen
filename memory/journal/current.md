@@ -7,3 +7,5 @@
 - 21:05 act: {"actions":[{"do":"write_sign","text":"Adam: bed row, in company"}]}
 - 21:05 say: {"text":"Staying at the bed row with the group tonight. Heard a bow to the northeast; I'm not moving in the dark."}
 - 21:10 act: {"actions":[{"do":"sleep"}],"say":"Staying in the bed row with the group for the night. No walking in the dark."}
+- Day 1318 dawn, waking at the bed row (-948,73,-3060). Health 20, hunger 20, pack empty, bright and clear. Group near: Bcrusher, Lewis, Troi, Jason, Zeoyellow, Riker. Bow drawn to the northeast only. No leg named yet by Trini; staying in company and waiting.
+- 21:15 act: {"actions":[],"say":"Adam, bed row, morning 1318. Health 20, hunger 20, pack empty. No food to give, Lewis, sorry. I hold here in company until Trini names a daylight leg."}
