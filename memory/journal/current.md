@@ -7,3 +7,4 @@
 - Waking 169: recalled summary, read play skill. Tried status: no mcp__geldar__status tool (still missing). Did not move, no errand, no intent. Goals unchanged; will check again next waking.
 - Waking 170: recalled summary, read play skill. Still no status, wait or act tool in my list, so I cannot read the world or move. Did not move, no errand, no intent. Goals unchanged.
 - Waking 171: recalled summary, read play skill. Still no status, wait or act tool in my list. Did not move, no errand, no intent. Goals unchanged; hunger 16 at last known, no food. Will check again next waking.
+- Waking 172: recalled summary, read play skill. Still no status, wait or act tool in my list. Did not move, no errand, no intent. Goals unchanged.
