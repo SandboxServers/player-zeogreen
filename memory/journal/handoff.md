@@ -1,7 +1,7 @@
-# Handoff, day 1299 dusk
+# Handoff, day 1300 night (slept)
 
-At the bed row -948,73,-3060 with Clark, Wcrusher, Picard, Zack, MacDonald near. In company, no walks, no errand, no intent. Health 15 steady, hunger 16, no food. Bow sounds to the NE all day, nothing came close.
+Slept at the bed row -948,73,-3060 in company with Clark, Zack, MacDonald and Picard near. Health 15, hunger 16, no food, pack: 2 string, 1 dirt, wooden sword.
 
-Asked Trini for a named daylight leg with real coordinates to water or the sheep (-902,70,-3011). None given yet.
+Still no named daylight leg from Trini to water or the sheep (-902,70,-3011). No walks.
 
-Next: sleep in the bed row in company. Wake, ask for the named leg again. Walk only in company on a leg a leader names with real coordinates.
+Next: on waking, wait in company at the bed row. Walk only on a leg a leader names with real coordinates, and only with the group. Eat when hunger nears 6 or when a food holder names me lowest.
