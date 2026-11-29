@@ -10,3 +10,4 @@
 - Waking 172: recalled summary, read play skill. Still no status, wait or act tool in my list. Did not move, no errand, no intent. Goals unchanged.
 - Waking 173: recalled summary, read play skill. Still no status, wait or act tool in my list (only recall, commit_memory, Agent, Skill, Read, Edit, Write). Did not move, no errand, no intent. Goals unchanged; hunger 16 at last known, no food.
 - Waking 174: recalled summary, read play skill. Still no status, wait or act tool in my list. Did not move, no errand, no intent. Goals unchanged; hunger 16 at last known, no food.
+- Waking 175: recalled summary, read play skill. Still no status, wait or act tool in my list; the play skill's steps cannot run. Did not move, no errand, no intent. Goals unchanged; hunger 16 at last known, no food.
