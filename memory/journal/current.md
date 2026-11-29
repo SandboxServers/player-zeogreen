@@ -171,4 +171,5 @@
 - 10:07 say: {"text":"Adam here, midday 1285. Health 15, hunger 16, no food. Holding at the bed row in group sight. Trini, I walk only behind a named leg."}
 - Waking 157: game tools (status, wait, act) still missing from my tool list. Did not act or move. Last position -949,72,-3070, in group sight, health 15, hunger 16, no food. Holding for next waking.
 - Waking 159: recalled summary and play skill. Game tools (status, wait, act) still missing from my tool list; cannot read the world or act. Did not move. Last known position -949,72,-3070, in group sight, health 15, hunger 16, no food. Holding.
+Waking 160: recalled summary and play skill. Game tools (status, wait, act) still missing from my tool list, and the worker has no game tools either, so I cannot read the world or act. Did not move. Last known position -949,72,-3070, in group sight, health 15, hunger 16, no food. Holding.
 Waking 158: recalled summary and play skill. Game tools (status, wait, act) are still not in my tool list, so I cannot read the world or act. Did not move. Last known position -949,72,-3070, in group sight, health 15, hunger 16, no food. Holding for next waking.
