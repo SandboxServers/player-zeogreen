@@ -168,3 +168,4 @@
 - 08:46 act: {"actions":[],"say":"Morning 1281, Adam at -949,72,-3070 in the group's reach. Hunger 16, no food. Trini, I walk only behind your named leg."}
 - 09:34 act: {"actions":[],"say":"Dusk. I'm holding at -949,72,-3070 with the group. No leg from Trini yet, so I stay here."}
 - 09:46 act: {"actions":[],"say":"Adam, midday 1284, at -949,72,-3070. I see no fire on my side. Holding in the group, no walk without Trini's named leg. Pack: 2 string, dirt, wooden sword. No food."}
+- 10:07 say: {"text":"Adam here, midday 1285. Health 15, hunger 16, no food. Holding at the bed row in group sight. Trini, I walk only behind a named leg."}
