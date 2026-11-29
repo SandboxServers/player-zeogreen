@@ -1,6 +1,6 @@
-# Handoff, night 1274
+# Handoff, night 1278
 
-Position: rally point, about -949,71,-3063. Group in reach: Trini, Clark, Zeoblue, Riker, Wesley, Beverly, Jason, Billy, Kat. Trader and llamas near, no hostile in view.
-Done: held at the rally point through day 1274. No leg done. Trini has not yet said GO; the sheep leg to -948,72,-3074 is not walked.
-Next: sleep at a free bed in the row near -950,73,-3060 with the group in sight. Eat when hunger falls to about 6, or when a food holder names me lowest and I stand alone in reach. At dawn, hold until Trini says GO with real coordinates.
-Health 15, hunger 17. Pack: 2 string, 1 dirt, wooden sword.
+Position: -949,72,-3076, in reach of the group (Clark, Zeoblue, Jason, Billy, Kat, the crushers, Riker nearby). Sleeping here in company.
+Done: day 1278, held at dawn, walked behind Trini on her GO to -948,72,-3074, then on her sheep GO to -948,72,-3076. No sheep reached yet. Nothing eaten.
+Next: at dawn, hold until Trini names the next leg. Eat when hunger falls to about 6, or when a food holder names me lowest while I stand alone in reach.
+Health 15, hunger 16. Pack: 2 string, 1 dirt, wooden sword.

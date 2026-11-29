@@ -139,3 +139,19 @@
 - 06:09 act: {"actions":[{"do":"goto","target":{"x":-949,"y":71,"z":-3063}}],"say":"Adam: I am 11 blocks off from the group, so I am walking back to -949,71,-3063 now to hold with you all."}
 - 06:13 act: {"actions":[{"do":"attack","target":"spider"}],"say":"Adam: spider hit me from the north. Fighting it here with the group."}
 - 06:13 act: {"actions":[{"do":"goto","target":{"x":-949,"y":71,"z":-3062}}],"say":"Adam: a spider drove me off to the south-west, to -945,60,-3087. I am walking back to the group at the rally point."}
+- 06:35 say: {"text":"Morning. Holding at the bed row with Bcrusher in reach. Hunger 17, so I will eat when it falls to about 6."}
+- 06:43 act: {"actions":[{"do":"goto","target":{"x":-950,"y":71,"z":-3063}}],"say":"Coming to -950,71,-3063 as Trini asked, in daylight."}
+- 06:47 say: {"text":"Night, Trini. Holding at the rally point in reach, not walking. I wait for your word in daylight."}
+- 06:55 act: {"actions":[{"do":"goto","target":{"x":-950,"y":71,"z":-3064}}],"say":"Walking to Trini at -950,71,-3064 in daylight, in company. Holding there."}
+- 07:03 act: {"actions":[{"do":"goto","target":{"x":-950,"y":72,"z":-3061}}],"say":"Night. I am going to the bed row near -950,73,-3060 with the group in sight to sleep."}
+- 07:03 act: {"actions":[{"do":"sleep"}]}
+- 07:07 act: {"actions":[{"do":"goto","target":{"x":-950,"y":71,"z":-3064}}],"say":"Adam here, coming back into reach at the rally point, -950,71,-3064, as Trini named. Holding for her GO."}
+- 07:36 act: {"actions":[{"do":"goto","target":{"x":-951,"y":73,"z":-3061}}],"say":"Night now. Moving to the bed row at -951,73,-3060 with the group in sight, then sleeping."}
+- 07:36 act: {"actions":[{"do":"goto","target":{"x":-950,"y":71,"z":-3063}}]}
+- 07:37 act: {"actions":[{"do":"goto","target":{"x":-950,"y":71,"z":-3063}}]}
+- 07:41 act: {"say":"Trini, I am at -950,73,-3060 in the bed row, holding where I stand. No one is in my sight. I am not walking in the dark."}
+- 07:45 act: {"say":"Morning, day 1278. I am still at -949,73,-3060 in the bed row, no one in my sight. Trini, I will walk to you on your GO once the light is bright."}
+- 07:49 act: {"actions":[{"do":"goto","target":{"x":-948,"y":72,"z":-3074}}],"say":"Following Trini's GO in daylight, walking behind her to -948,72,-3074. I stop there and wait with the group."}
+- 07:49 act: {"say":"I am at -949,72,-3074 with Trini, Jason and Kat in reach. Riker and Wesley are about 12 back. I hold here and wait for Trini's next step."}
+- 07:54 act: {"actions":[{"do":"goto","target":{"x":-948,"y":72,"z":-3076}}],"say":"Following Trini's GO for the sheep, walking behind her to -948,72,-3076. I will not pass her."}
+- 07:54 act: {"say":"At -949,72,-3076 with Clark, Zeoblue, the crushers, Jason, Billy and Kat in reach. It is dusk and I walk nowhere until Trini says so."}
