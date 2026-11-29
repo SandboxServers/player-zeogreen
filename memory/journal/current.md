@@ -6,3 +6,4 @@
 - Waking 300: recalled summary, read play skill. My tool list still has no status, wait or act, so the play loop cannot run. No errand, no intent. Did not move. Staying put near the bed row, in group sight, hunger 16, no food.
 - Waking 301: recalled summary, read play skill. status, wait and act are still not in my tool list, so I cannot run the loop. No errand, no intent. Did not move. Staying put near the bed row, in group sight, hunger 16, no food.
 - Waking 302: recalled summary, read play skill. status call returned no such tool (mcp__geldar__status). Game tools still absent. No errand, no intent. Did not move. Staying put near the bed row, in group sight, hunger 16, no food.
+- Waking 303: recalled summary, read play skill. My tool list still has no status, wait or act (no mcp__geldar__ game tools at all). Cannot run the loop. No errand, no intent. Did not move. Staying put near the bed row, in group sight, hunger 16, no food.
