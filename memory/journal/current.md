@@ -67,3 +67,19 @@
 - 06:32 say: {"text":"Ate the bread, hunger 20, health 10.8. Holding in company here, waiting for Trini to call the group."}
 - 06:36 act: {"actions":[{"do":"goto","target":{"x":-942,"y":72,"z":-3044}}],"say":"Following Trini back to the bed row at -942,72,-3044, in company."}
 - 06:45 say: {"text":"Adam here, morning 1346, at the bed row. Pack empty, hunger 17. Holding in company. Trini, when you move, please name the water or cow leg with coordinates."}
+- 06:54 act: {"say":"Adam here at the bed row, in company. Health 15.7, hunger 17, pack empty. Night, holding still. I walk only on a named leg with coordinates.","actions":[]}
+- 07:02 act: {"say":"Adam, midday 1347, bed row, health 15.7, hunger 17, pack empty. I name myself for Trini's leg to the stores chests, in company. I walk behind Trini and stop when she stops. I take food only wh
+- 07:04 act: {"say":"Adam at the bed row, dusk 1347, health 15.7, hunger 17, pack empty. I did not walk the chest leg; I hold here in company for the night and will sleep in the row.","actions":[]}
+- 07:20 act: {"say":"Adam, night 1348, at the bed row in company. Hunger 17, health 15.7. I hold here and take a bed at first light. No walking in the dark."}
+- 07:24 act: {"say":"Adam at the bed row, -946,73,-3047, health 15.7, hunger 17, pack empty. Trini, I am in your reach list: I name myself for the cooked pork if you hold it for me."}
+- 07:28 act: {"say":"Trini, I see no one yet at -944,72,-3045. I stay at -946,73,-3047 and take the pork when you are here."}
+- 07:30 act: {"say":"Trini, I walk now to -945,73,-3045 as you named, in company, and I will say my name when I am there.","actions":[{"do":"goto","target":{"x":-945,"y":73,"z":-3045}}]}
+- 07:30 act: {"say":"Adam, in reach of Trini at -945,73,-3045. Health 15.7, hunger 17. Trini, I take the cooked pork."}
+- 07:32 act: {"say":"Adam holds the cooked pork, night 1349, with Trini within reach. I eat it when my hunger nears 6. I stay here in company; no walking in the dark."}
+- 07:37 act: {"say":"Adam, morning 1349, holding one cooked pork in reach of Trini. Beverly, health 12.5 is lower than mine: come within 2 blocks and name yourself, and I will hand it to you."}
+- 07:45 act: {"say":"Adam at dusk 1349, -944,73,-3045 with Trini in reach, holding one cooked pork. Not walking in the dark. I take a white bed at first light if one is free."}
+- 07:49 act: {"say":"Adam, morning 1350, bed row at -944,73,-3045 with Trini in reach. Health 15.7, hunger 17, holding one cooked pork. I stay here in company. Trini or Data, name a daylight leg with coordinates b
+- 07:57 act: {"say":"Adam, sun low 1350, at -944,73,-3045 with Trini in reach. Trini, I need a bed before dark. Name one in sight and I walk the 2 blocks to it. Otherwise I stay here in company."}
+- 08:01 act: {"actions":[{"do":"goto","target":{"x":-944,"y":73,"z":-3048}}],"say":"Adam walking the 2 blocks to the white bed at -944,73,-3048, as Trini named it. I take it and sleep there in company."}
+- 08:01 act: {"actions":[{"do":"use","at":{"x":-944,"y":73,"z":-3048}}],"say":"Adam is on the white bed at -944,73,-3048, in company with Data, MacDonald and Beverly. Sleeping here."}
+- 08:01 act: {"say":"Adam: the bed use did not take (it said that block is a bed). Trini, I stand at -944,73,-3049, beside the bed at -944,73,-3048. Data, which way do I face to lie in it?"}
