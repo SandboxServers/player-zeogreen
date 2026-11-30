@@ -17,3 +17,6 @@
 - Day 1327 dusk: dim, at bed row, health 20, hunger 20. Zeopink has no food; Laforge holds one potato for Zeopink if she stands alone within 2 blocks. Not my food. No leg named. Holding in company.
 - Day 1327 night, later: dim, at bed row, health 20, hunger 20. Trini died at the chests and came back here, saying something is shooting. Bow sounds to the northeast. Not enclosed, so I do not sleep yet. Holding in company.
 - Day 1325 midday, later: Riker is lowest (hunger 17, health 9.8) and Laforge's potato is set for him. I am at 20, so I do not claim food. No leg named. Holding.
+- 00:33 say: {"text":"Adam here, bed row, -948,73,-3060. Health 20, hunger 20, no food. I hold still and will walk only on a named leg, in reach of the group."}
+- 00:37 act: {"actions":[{"do":"goto","target":{"x":-936,"y":73,"z":-3047}}],"say":"Adam walking Trini's named leg one to -936,73,-3047, in company.","intent":{"goal":"walk_leg_one_with_trini","program":"travel","
+- 00:42 act: {"actions":[{"do":"goto","target":{"x":-947,"y":73,"z":-3047}}],"say":"Adam going to the bed row with Trini before dark, in company.","intent":{"goal":"return_to_bed_row_before_dark","program":"travel
