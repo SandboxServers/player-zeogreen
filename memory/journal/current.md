@@ -57,3 +57,5 @@
 - 05:47 act: {"actions":[{"do":"sleep"}]}
 - 05:59 act: {"actions":[{"do":"sleep"}]}
 - 05:59 act: {"actions":[{"do":"sleep"}]}
+- 06:00 say: {"text":"Adam here, at the bed row in company. Pack empty, not walking. I will wait for a named daylight leg, and I will eat when a food holder names me lowest."}
+- Day 1345 morning: bright, at bed row in company, health 9.8, hunger 17, pack empty. Trini says no verified food or water yet, so no leg named. Holding in company; eat when hunger nears 6.
