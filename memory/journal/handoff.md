@@ -1,5 +1,5 @@
-# Handoff, day 1322 night (sleeping)
+# Handoff, day 1327 night
 
-At the bed row, -948,73,-3060, in company (Bcrusher, Lewis, Jason, Zeoyellow, Riker, Data, Laforge, Macdonald). Health 20, hunger 20, pack empty. No errand running; not walking.
-No leg named yet by Trini or Data. Laforge holds one potato for Lewis first. Lewis first claim on food.
-On waking: wait in company for a named leg with coordinates. Walk only in company on that leg. Eat when hunger nears 6 or a food holder names me lowest.
+At the bed row, -948,73,-3060, in company with the group. Health 20, hunger 20, pack empty. Not enclosed, so not asleep. No errand running; not walking.
+No leg named or moved yet (Trini's chicken, Clark's sheep at -902,70,-3011). Trini came back to the bed row after dying at the chests, reporting something shooting.
+On waking: wait in company for a named leg with coordinates. Walk only in company on that leg. Eat when hunger nears 6 or a food holder names me lowest. Before sleep, be enclosed or in the group, then reflect.

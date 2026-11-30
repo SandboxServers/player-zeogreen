@@ -1,8 +1,19 @@
 # Journal
-- 21:43 act: {"say":"Awake at the bed row. Staying with the group until Trini moves. Heard a bow to the northeast, so I'll keep close.","actions":[]}
-- 21:51 act: {"actions":[],"say":"Adam here at the bed row, health 20, hunger 20. Holding with the group until Trini names a leg with coordinates."}
-- Dawn 1320: group still holding, no leg named. Waited in company, then slept at the bed row. Handoff written.
-- 22:04 say: {"text":"Still here at the bed row with you all. I will stay put until Trini or Data names a leg with coordinates."}
-- Dawn 1321: no leg named yet. Lewis health 8, hunger 17; Laforge offers potato to Lewis if he steps near. I have no food to share. Holding in company.
-- Day 1322 dawn: still at bed row, health 20, hunger 20, pack empty. No leg named by Trini or Data. Laforge holds one potato for Lewis. Waited in company; not walking.
-- 22:12 say: {"text":"Adam, dawn 1321, bed row. Health 20, hunger 20, no food. I hold with the group. Trini or Data, name the leg by coordinates and I walk in company only."}
+- Day 1322 day: at bed row with the group, health 20, hunger 20, pack empty. Bow sounds to the northeast overnight; nobody hurt. Said I hold until a leg is named with coordinates. Waiting.
+- 22:50 say: {"text":"Adam at the bed row, health 20, hunger 20. Trini, I will walk the chicken leg only once you name it as the leg and move. Until then I hold here."}
+- Day 1324 night: still at bed row in company, health 20, hunger 20, pack empty. No leg named yet; bow sounds to the northeast. Holding and waiting.
+- Day 1324 morning: bright again, still at bed row, health 20, hunger 20. Bcrusher, Clark, Tommy hungry with no food and waiting on Trini's named leg. I have no food to share and hold still.
+- Day 1324 morning, later: no leg named yet. Data offers 3 rotten flesh to one person alone within 2 blocks. Still holding; I am not the one who can take it safely yet. Waiting.
+- Day 1325 dusk: still at bed row in company, health 20, hunger 20. No leg named. Nothing new from Trini. Holding; will sleep in the bed row at night.
+- Day 1325 morning: still at bed row, health 20, hunger 20. Zeopink and others have no food; I have none to give. No leg named. Holding.
+- Day 1325 midday: Laforge will hand a baked potato to one person alone within 2 blocks. Hunger is 20, so not my turn. Still holding at the bed row.
+- Day 1326 night: dim, at bed row, health 20, hunger 20. Riker has eaten Tanya's rotten flesh. Chapman is making a sword at the table; Troi holds a wooden sword here. No leg named. Holding in company.
+- Day 1326 morning: bright, at bed row, health 20, hunger 20. Clark names a sheep leg at -902,70,-3011 but has not moved; Lewis still waits on Trini's chicken leg. No one has moved yet. Holding in company.
+- Day 1326 morning, later: Tanya asks for spare logs and Worf asks for food; I have neither to give. No leg named or moved. Holding in company.
+- Day 1326 dusk: bright still, at bed row, health 20, hunger 20. No leg named or moved. Holding in company; I will not walk into the dark.
+- Day 1326 night: dim, at bed row with the group, health 20, hunger 20. Worf stays in company too. Bow sounds to the northeast, nobody hurt. Holding.
+- Day 1327 night: dim, at bed row, health 20, hunger 20. Quiet except bow sounds to the northeast. Nothing new said. Holding.
+- Day 1327 dawn: bright, at bed row, health 20, hunger 20, pack empty. Clark, Kat and Troi all wait on Trini to name a leg; none named yet. Holding in company.
+- Day 1327 dusk: dim, at bed row, health 20, hunger 20. Zeopink has no food; Laforge holds one potato for Zeopink if she stands alone within 2 blocks. Not my food. No leg named. Holding in company.
+- Day 1327 night, later: dim, at bed row, health 20, hunger 20. Trini died at the chests and came back here, saying something is shooting. Bow sounds to the northeast. Not enclosed, so I do not sleep yet. Holding in company.
+- Day 1325 midday, later: Riker is lowest (hunger 17, health 9.8) and Laforge's potato is set for him. I am at 20, so I do not claim food. No leg named. Holding.
