@@ -52,3 +52,7 @@
 - 05:21 say: {"text":"Adam at the bed row in company for the night. Health 9.8, hunger 17, pack empty. Holding; I will sleep here."}
 - Day 1342 day: bright, at bed row in company (Picard, Clark, Laforge, Tommy, Zeopink, Zeoblue, Data nearby). Health 9.8, hunger 17, pack empty. No leg named by Trini or Data. Holding; waiting for a named leg or hunger near 6.
 - Day 1343 dusk: thunder, at bed row in company, health 9.8, hunger 17, pack empty. No leg named all day; Clark, Kat, Tanya, Tommy, Worf all wait on a named daylight leg. Slept at the bed row in company.
+- 05:35 act: {"actions":[{"do":"sleep"}],"say":"Night at the bed row with the group around me. I will rest here."}
+- 05:43 act: {"actions":[],"say":"Adam, morning 1343, at the bed row with you all. Trini or Data, if you name a daylight leg by coordinates, I will walk it in company."}
+- 05:47 act: {"actions":[{"do":"sleep"}]}
+- 05:59 act: {"actions":[{"do":"sleep"}]}
