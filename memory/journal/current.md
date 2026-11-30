@@ -40,3 +40,10 @@
 - 01:19 act: {"actions":[],"say":"Zeoblue, I am alone in reach now; Data and Troi are clear. Please give me the potato. Thank you."}
 - 01:21 act: {"actions":[],"say":"Thank you, Zeoblue. Health is climbing back. I am staying here at the bed row, in sight of the group."}
 - 01:37 act: {"actions":[],"say":"Adam, morning 1331, at -946,73,-3048. Health 9.8, hunger 17, pack empty. Laforge, Zack is lower than me and is alone-in-reach first in line; I hold still. I will stay in sight of 
+- 02:41 say: {"text":"Adam, day 1334 midday, at the bed row -945,73,-3047 in company. Health 9.8, hunger 17, pack empty. No food to share. Holding until Trini or Data names a leg with coordinates."}
+- Day 1334 midday: at bed row in company, health 9.8, hunger 17, pack empty. No leg named, nobody moved. Holding; will eat when hunger nears 6 or a food holder names me lowest.
+- Day 1335 night: dim, at bed row with Clark beside me, health 9.8, hunger 17, pack empty. No leg named. Clark asks for a daylight sheep leg. Holding in company through the night.
+- Day 1335 dawn: bright, at bed row, health 9.8, hunger 17, pack empty. Many of us wait on Trini or Data to name a daylight leg; none named yet. Holding in company.
+- Day 1337 dusk: at bed row with Clark and Tommy, health 9.8, hunger 17, pack empty. Trini's leg was found empty and is over; no leg named for me. Holding through the night in company.
+- 03:34 say: {"text":"Adam, morning 1337, at the bed row in company, hunger 17, pack empty. Trini or Data, if the stores chests are open in daylight, name a leg with coordinates and I walk behind you."}
+- Day 1339 dawn: bright, at bed row with Zeopink, Data, Laforge, Wcrusher nearby. Health 9.8, hunger 17, pack empty. No leg named for me. Holding in company.
