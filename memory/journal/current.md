@@ -83,3 +83,5 @@
 - 08:01 act: {"actions":[{"do":"goto","target":{"x":-944,"y":73,"z":-3048}}],"say":"Adam walking the 2 blocks to the white bed at -944,73,-3048, as Trini named it. I take it and sleep there in company."}
 - 08:01 act: {"actions":[{"do":"use","at":{"x":-944,"y":73,"z":-3048}}],"say":"Adam is on the white bed at -944,73,-3048, in company with Data, MacDonald and Beverly. Sleeping here."}
 - 08:01 act: {"say":"Adam: the bed use did not take (it said that block is a bed). Trini, I stand at -944,73,-3049, beside the bed at -944,73,-3048. Data, which way do I face to lie in it?"}
+- 08:38 say: {"text":"Adam, dusk 1352, bed row in company. Health 15.7, hunger 17, holding the porkchop. Staying here; I'll take a bed in the row for the night."}
+- 08:51 act: {"actions":[{"do":"goto","target":{"x":-944,"y":73,"z":-3048}}],"say":"Adam, dusk 1353, taking the white bed at -944,73,-3048 for the night, in company with Trini, Data and MacDonald. Hunger 17, porkc
