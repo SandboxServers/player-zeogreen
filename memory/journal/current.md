@@ -59,3 +59,10 @@
 - 05:59 act: {"actions":[{"do":"sleep"}]}
 - 06:00 say: {"text":"Adam here, at the bed row in company. Pack empty, not walking. I will wait for a named daylight leg, and I will eat when a food holder names me lowest."}
 - Day 1345 morning: bright, at bed row in company, health 9.8, hunger 17, pack empty. Trini says no verified food or water yet, so no leg named. Holding in company; eat when hunger nears 6.
+- 06:14 say: {"text":"Adam here at the bed row, health 9.8, hunger 17, pack empty. Holding in company until daylight. I walk only on a named leg with coordinates."}
+- 06:30 act: {"actions":[{"do":"goto","target":{"x":-928,"y":71,"z":-3040}}],"say":"Adam walking to Trini at the food chests -928,71,-3040, in company with Picard and Clark. Trini, I am coming for the bread.","int
+- 06:30 act: {"actions":[{"do":"goto","target":{"x":-931,"y":71,"z":-3041}}],"say":"Adam, coming to you now, Trini, at -931,71,-3041. Health 9.8, hunger 17, pack empty."}
+- 06:30 act: {"actions":[],"say":"Trini, Adam here, alone with you at -930,71,-3041. Hunger 17, health 9.8. I am ready for the bread."}
+- 06:32 act: {"actions":[{"do":"eat"}],"say":"Thank you, Trini. Eating the bread now."}
+- 06:32 say: {"text":"Ate the bread, hunger 20, health 10.8. Holding in company here, waiting for Trini to call the group."}
+- 06:36 act: {"actions":[{"do":"goto","target":{"x":-942,"y":72,"z":-3044}}],"say":"Following Trini back to the bed row at -942,72,-3044, in company."}
