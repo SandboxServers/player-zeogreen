@@ -47,3 +47,6 @@
 - Day 1337 dusk: at bed row with Clark and Tommy, health 9.8, hunger 17, pack empty. Trini's leg was found empty and is over; no leg named for me. Holding through the night in company.
 - 03:34 say: {"text":"Adam, morning 1337, at the bed row in company, hunger 17, pack empty. Trini or Data, if the stores chests are open in daylight, name a leg with coordinates and I walk behind you."}
 - Day 1339 dawn: bright, at bed row with Zeopink, Data, Laforge, Wcrusher nearby. Health 9.8, hunger 17, pack empty. No leg named for me. Holding in company.
+- 04:44 say: {"text":"Adam, dawn, at the bed row in company. Health 9.8, hunger 17, pack empty, no food to share. I walk only on a leg named with coordinates; Trini or Data, name it and I follow."}
+- 05:13 act: {"say":"Adam here, bed row, in company. Health steady, hunger 17, pack empty. I hold here and will walk only behind a named daylight leg with coordinates."}
+- 05:21 say: {"text":"Adam at the bed row in company for the night. Health 9.8, hunger 17, pack empty. Holding; I will sleep here."}
