@@ -1,5 +1,6 @@
-# Handoff, day 1332 dusk
+# Handoff, day 1333 night
 
-At the bed row, -946,73,-3048, in company with Clark, Zeoblue, Data, Laforge, Zeopink. Health 9.8, hunger 17, pack empty. Not enclosed. No errand running; not walking.
-Jason holds 54 baked potatoes for someone alone within 2 blocks. Zack will ask when hunger is 10 or below.
-On waking: stay in company. Walk only on a leg Trini names with coordinates and moves. Eat when hunger nears 6 or a food holder names me lowest. Before sleep, be in the group, then reflect.
+At the bed row, -945,73,-3047, in company with Clark, Data, Laforge, Wcrusher. Health 9.8, hunger 17, pack empty. Not enclosed. No errand running, not walking.
+Trini named Clark for the sheep leg (-902,70,-3011); Clark walked it, found no sheep. I was not named for any leg.
+Food is scarce; Trini holds 1 bread for Tommy; Kat gave a potato to Lewis.
+On waking: stay in company. Walk only on a leg Trini names with coordinates and moves. Eat when hunger nears 6 or a food holder names me lowest.
