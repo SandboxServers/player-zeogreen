@@ -66,3 +66,4 @@
 - 06:32 act: {"actions":[{"do":"eat"}],"say":"Thank you, Trini. Eating the bread now."}
 - 06:32 say: {"text":"Ate the bread, hunger 20, health 10.8. Holding in company here, waiting for Trini to call the group."}
 - 06:36 act: {"actions":[{"do":"goto","target":{"x":-942,"y":72,"z":-3044}}],"say":"Following Trini back to the bed row at -942,72,-3044, in company."}
+- 06:45 say: {"text":"Adam here, morning 1346, at the bed row. Pack empty, hunger 17. Holding in company. Trini, when you move, please name the water or cow leg with coordinates."}
