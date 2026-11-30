@@ -56,3 +56,4 @@
 - 05:43 act: {"actions":[],"say":"Adam, morning 1343, at the bed row with you all. Trini or Data, if you name a daylight leg by coordinates, I will walk it in company."}
 - 05:47 act: {"actions":[{"do":"sleep"}]}
 - 05:59 act: {"actions":[{"do":"sleep"}]}
+- 05:59 act: {"actions":[{"do":"sleep"}]}
