@@ -20,3 +20,23 @@
 - 00:33 say: {"text":"Adam here, bed row, -948,73,-3060. Health 20, hunger 20, no food. I hold still and will walk only on a named leg, in reach of the group."}
 - 00:37 act: {"actions":[{"do":"goto","target":{"x":-936,"y":73,"z":-3047}}],"say":"Adam walking Trini's named leg one to -936,73,-3047, in company.","intent":{"goal":"walk_leg_one_with_trini","program":"travel","
 - 00:42 act: {"actions":[{"do":"goto","target":{"x":-947,"y":73,"z":-3047}}],"say":"Adam going to the bed row with Trini before dark, in company.","intent":{"goal":"return_to_bed_row_before_dark","program":"travel
+- 00:46 say: {"text":"Adam here, morning, at the bed row, health 20. Pack empty. Trini, I will walk your named leg with coordinates, in company."}
+- Day 1328 morning: bright, at bed row with Trini, Clark, Data, Laforge nearby. Health 20, hunger 20, pack empty. Said I walk only Trini's named leg. No leg named yet. Waiting in company.
+- Day 1329 afternoon: Trini named leg to -936,73,-3047 and moved; I walked with the group and arrived in company. Health 20, hunger 20, pack empty. Holding at leg-one stop for the next named leg.
+- 00:54 act: {"actions":[{"do":"goto","target":{"x":-936,"y":73,"z":-3047}}],"say":"Zeogreen walking with Trini to -936,73,-3047, in company, in daylight.","intent":{"goal":"walk_trini_leg_to_leg_stop","program":"
+- 00:59 act: {"actions":[{"do":"attack","target":"zombie"}],"say":"Zombie at my north-west, attacking. I'm fighting it here in company."}
+- 00:59 act: {"actions":[{"do":"goto","target":{"x":-936,"y":73,"z":-3047}},{"do":"attack","target":"zombie"}],"say":"Zombie on me. Moving back into the group at the stop, then fighting it."}
+- 00:59 act: {"actions":[{"do":"attack","target":"zombie"}],"say":"Zombie north of me, I am bare-handed. Troi, I'm fighting it now; come stand with me if you can."}
+- 00:59 act: {"actions":[],"say":"Zombie is 4 blocks south of me. I'm bare-handed, staying with the group at the stop."}
+- 01:00 act: {"actions":[{"do":"goto","target":{"x":-937,"y":73,"z":-3047}}],"say":"Health 4, I'm alone at -941,71,-3063 and being hit. Walking back to the group at -937,73,-3047.","intent":{"goal":"return_to_grou
+- Day 1329 night to morning: bare-handed, alone at -941,71,-3063 after the zombie fight; hit by zombies and burned, health down to 4. Walked back to the group at the bed row. Health 4, hunger 17, no food. Asked Laforge and Trini for food; Trini holds one more bread. Staying with Troi and Clark.
+- 01:00 act: {"actions":[],"say":"Adam back at the bed row with Troi and Clark, health 4, hunger 17, no food. I am the lowest here. Laforge, if your baked potato is free, I would take it; I will stay in the group.
+- 01:01 act: {"actions":[],"say":"Troi, honestly: health 4, hunger 17, I was alone in the dark and got hit by zombies and a fire. Trini, if the one more bread is free, I am the lowest and I would take it. I stay w
+- 01:02 act: {"actions":[],"say":"Thank you, Trini and Zeoblue. I am at the bed row, -946,73,-3048, by Troi and Clark. Zeoblue, I will stay here and take the potato when you hand it over."}
+- 01:04 act: {"actions":[],"say":"Trini, I am staying put at -946,73,-3048 beside Troi and Clark; I will not walk alone to you. Please come here with the bread, or I will come with Clark if you call me. Laforge, I
+- 01:06 act: {"actions":[{"do":"eat"}],"say":"Thank you, Trini, for the bread. Eating now, with Troi and Clark beside me."}
+- 01:08 act: {"actions":[],"say":"Zeoblue, I am here at -946,73,-3048 and waiting for the potato. I will eat it as soon as it is in my hand."}
+- 01:17 act: {"actions":[],"say":"Adam, morning 1331, at -946,73,-3048. Health 4, hunger 17. Troi, Clark, Data: please step two blocks away so Zeoblue's potato can reach me. Tommy is first for Trini's bread, I wil
+- 01:19 act: {"actions":[],"say":"Zeoblue, I am alone in reach now; Data and Troi are clear. Please give me the potato. Thank you."}
+- 01:21 act: {"actions":[],"say":"Thank you, Zeoblue. Health is climbing back. I am staying here at the bed row, in sight of the group."}
+- 01:37 act: {"actions":[],"say":"Adam, morning 1331, at -946,73,-3048. Health 9.8, hunger 17, pack empty. Laforge, Zack is lower than me and is alone-in-reach first in line; I hold still. I will stay in sight of 
